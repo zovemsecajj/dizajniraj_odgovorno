@@ -1,0 +1,132 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Outfit", sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+    padding: 0 2rem;
+}
+
+
+.cover-sekcija {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.cover-sekcija h1 {
+   font-family: "Outfit", sans-serif;
+    font-size: 3rem;
+    color: #2b2118;
+    margin-bottom: 1rem;
+}
+
+.back-btn {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    background-color: #2b2118;
+    color: #f7ede2;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.back-btn:hover {
+    background-color: #3b2a23;
+}
+
+
+.content {
+    max-width: 900px;
+    margin: 0 auto 3rem auto;
+}
+
+.content article {
+    margin-bottom: 2rem;
+}
+
+.content h2 {
+       font-family: "Outfit", sans-serif;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    color: #2b2118;
+}
+
+.content h3 {
+    font-family: "Outfit", sans-serif;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: #4a3a2a;
+}
+
+.content p, .content li {
+    font-size: 1rem;
+    margin-bottom: 0.8rem;
+}
+
+.content ul, .content ol {
+    margin-left: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+}
+
+table, th, td {
+    border: 1px solid #2b2118;
+}
+
+th, td {
+    padding: 0.5rem;
+    text-align: left;
+}
+
+th {
+    background-color: #CBCBCB;
+}
+
+figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 2rem 0; 
+}
+
+figure img {
+    max-width: 80%;  
+    height: auto;
+    border: 3px solid #2b2118; 
+    border-radius: 10px;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+}
+
+figure figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    color: #333; 
+    text-align: center;
+    font-style: italic;
+}
+
+
+.footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #2b2118;
+    color: #f7ede2;
+}
+
+
+@media (max-width: 768px) {
+    .cover-sekcija h1 {
+        font-size: 2rem;
+    }
+}

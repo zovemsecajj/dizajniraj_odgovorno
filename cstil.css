@@ -1,0 +1,117 @@
+/* Reset */* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Outfit", sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+    padding: 0 2rem;
+}
+
+.cover-sekcija {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.cover-sekcija h1 {
+    font-size: 3rem;
+    color: #2b2118;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+.back-btn {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    background-color: #2b2118;
+    color: #f7ede2;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.back-btn:hover {
+    background-color: #3b2a23;
+}
+
+/* Content */
+.content {
+    max-width: 900px;
+    margin: 0 auto 3rem auto;
+}
+
+.content article {
+    margin-bottom: 2.5rem;
+}
+
+.content h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #2b2118;
+}
+
+
+.checklist {
+    list-style: none;
+    margin-left: 0;
+}
+
+.checklist li {
+    margin-bottom: 0.8rem;
+    font-size: 1rem;
+}
+
+.checklist input[type="checkbox"] {
+    margin-right: 0.6rem;
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+
+.footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #2b2118;
+    color: #f7ede2;
+}
+
+
+@media (max-width: 768px) {
+    .cover-sekcija h1 {
+        font-size: 2rem;
+    }
+
+    .content h2 {
+        font-size: 1.5rem;
+    }
+}
+
+
+
+.final-check {
+    margin-top: 3rem;
+    text-align: center;
+}
+
+.final-check p {
+    font-size: 1.05rem;
+    max-width: 700px;
+    margin: 0 auto 1.5rem auto;
+    color: #444;
+}
+
+.final-check img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}

@@ -1,0 +1,246 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: "Outfit", sans-serif;
+    line-height: 1.5;
+}
+
+
+.cover {
+    height: 100vh;
+    background-image: url('media/slika1.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    text-align: center;
+}
+
+
+.naslov-container {
+    position: relative;
+    display: inline-block;
+    text-align: center;
+    top: -50px;
+}
+
+/* Dizajniraj */
+.dizajniraj {
+    font-family: "Outfit", sans-serif;
+	font-weight: 300;
+	font-style: normal;
+    font-size: 7rem;
+    color: #EEEEEE;
+    font-weight: 300;
+    display: block;
+    z-index: 1;
+}
+
+/* ODGOVORNO */
+.odgovorno {
+    font-family: "Passion One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+    font-size: 10rem;
+    color: #EEEEEE;
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    transition: color 0.3s;
+}
+
+.odgovorno:hover {
+    color: #2b2118;
+	text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* Scroll strelica */
+.scroll-arrow {
+    position: absolute;
+    bottom: 60px;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+}
+
+.scroll-arrow:hover {
+	bottom: 10%;
+	width: 60px;
+	height: 60px;
+}
+
+
+.uvod-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 4rem 2rem;
+    gap: 2rem;
+    background-color: #777C6D;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #fff; 
+}
+
+.uvod-text {
+    flex: 1 1 400px;
+	color: #EEEEEE;
+}
+
+.uvod-text h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+	color: #2b2118;
+}
+
+.uvod-text p {
+    font-size: 1.1rem;
+}
+
+.uvod-img {
+    flex: 1 1 400px;
+}
+
+.uvod-img img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+
+
+.navigacija {
+    display: flex;
+    justify-content: center;
+    background-color: #2b2118;
+}
+
+.navigacija ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navigacija a {
+    color: #f7ede2;
+    text-decoration: none;
+    padding: 10px;
+}
+
+.navigacija a:hover {
+    text-decoration: underline;
+}
+
+
+.sekcija {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2rem;
+    padding: 2rem 2rem;
+    background-color: #CBCBCB; 
+}
+
+
+.sekcija.reverse {
+    flex-direction: row-reverse;
+}
+
+.sekcija .tekst {
+    flex: 1 1 400px;
+}
+
+.sekcija .tekst h2 a {
+    text-decoration: none;
+    color: #333;
+}
+
+.sekcija .tekst h2 a:hover {
+    color: #777C6D;
+}
+
+.sekcija .tekst p {
+    font-size: 1rem;
+    margin-top: 1rem;
+	background-color: #EEEEEE;
+	padding: 10px 15px; 
+}
+
+.sekcija .slika {
+    flex: 1 1 400px;
+}
+
+.sekcija .slika img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+	border: 6px solid #2b2118;
+}
+
+
+.footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #2b2118;
+    color: #f7ede2;
+}
+/* CHECKLIST LINK NA DNU */
+.checklist-link {
+    text-align: center;
+    padding: 3rem 2rem;
+    background-color: #777C6D;
+    color: #EEEEEE;
+}
+
+.checklist-link p {
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin: 0 auto 1.5rem auto;
+}
+
+.checklist-btn {
+    display: inline-block;
+    padding: 0.7rem 1.4rem;
+    background-color: #2b2118;
+    color: #f7ede2;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.checklist-btn:hover {
+    background-color: #3b2a23;
+    transform: translateY(-2px);
+}
+
+
+@media (max-width: 1024px) {
+    .dizajniraj { font-size: 8rem; }
+    .odgovorno { font-size: 5rem; top: 65%; }
+}
+
+@media (max-width: 768px) {
+    .uvod-section, .sekcija { flex-direction: column; text-align: center; }
+    .dizajniraj { font-size: 6rem; }
+    .odgovorno { font-size: 4rem; top: 60%; }
+}
+
+@media (max-width: 480px) {
+    .dizajniraj { font-size: 4rem; }
+    .odgovorno { font-size: 3rem; top: 55%; }
+    .scroll-arrow { width: 40px; height: 40px; bottom: 40px; }
+}
